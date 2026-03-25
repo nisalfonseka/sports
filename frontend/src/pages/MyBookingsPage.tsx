@@ -7,7 +7,6 @@ import { GlassCard } from '@/components/ui/glass-card';
 import { AnimatedButton } from '@/components/ui/animated-button';
 import { LoadingSpinner } from '@/components/ui/loading-spinner';
 import type { BookingStatus } from '@/types';
-import { getFacilityName, getFacilitySlug } from '@/types';
 import { cn } from '@/lib/utils';
 import * as api from '@/services/api';
 import type { ApiBooking } from '@/services/api';

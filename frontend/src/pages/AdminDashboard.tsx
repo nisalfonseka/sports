@@ -24,7 +24,6 @@ import { useAuth } from '@/context/AuthContext';
 import { StatusBadge } from '@/components/ui/status-badge';
 import { GlassCard } from '@/components/ui/glass-card';
 import { LoadingSpinner } from '@/components/ui/loading-spinner';
-import type { BookingStatus } from '@/types';
 import { cn } from '@/lib/utils';
 import * as api from '@/services/api';
 import type { ApiBooking, ApiFacility, ApiUser } from '@/services/api';
